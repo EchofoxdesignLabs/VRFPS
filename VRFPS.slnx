@@ -1,9 +1,7 @@
 ﻿<Solution>
-  <Project Path="MCPForUnity.Runtime.csproj" />
   <Project Path="CrashKonijn.Goap.Resolver.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="CrashKonijn.Goap.csproj" />
-  <Project Path="MCPForUnity.Editor.csproj" />
   <Project Path="VRFPSKit.csproj" />
   <Project Path="CrashKonijn.Goap.Editor.csproj" />
   <Project Path="VRFPSKit.HandPoses.csproj" />
